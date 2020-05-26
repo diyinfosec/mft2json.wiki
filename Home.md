@@ -5,7 +5,7 @@ The $MFT is a critical file that holds information about all the files and direc
 
 ## Overview ##
 The aim of the mft2json project is to provide the following:
-1. A way to acquire the $MFT file. 
+1. A way to [acquire](https://github.com/diyinfosec/mft2json/wiki/Acquiring-the-MFT) the $MFT file. 
 2. A way to parse it into constituent data structures. 
 3. A way to run queries against these data structures. 
 4. Usecases that combine these queries into useful analysis. 
