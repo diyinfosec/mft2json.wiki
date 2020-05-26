@@ -78,7 +78,7 @@ server.host: "192.168.124.168"
 
 #- IP of Elasticsearch. (To check: This can be localhost but I was getting some errors and did not fully troubleshoot)
 elasticsearch.hosts: ["http://192.168.124.168:9200"]
-
+```
 ## Loading the data
 I wrote a simple bash script and set an alias for it. Whenever I run the script it:
 * Deletes the existing index (mft) in Elasticsearch
