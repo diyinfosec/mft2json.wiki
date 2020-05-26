@@ -1,9 +1,15 @@
 Having the MFT parsed into JSON provides some easy options to query it. 
 
-## Possible approaches 
-* [jq/jshon](https://asciinema.org/a/29298)
-* Elastic Stack - and of course Splunk
+## Querying with Elastic Stack
+Elasticsearch, Logstash and Kibana provide an easy way to ingest JSON and run queries against the data. The key challenge is to have a robust data model which is documented **TODO** here. 
 
-I added some notes about using Elastic Stack [here](https://github.com/diyinfosec/mft2json/wiki/Importing-the-MFT-JSON-to-Elastic-Stack)
+The following pages in this Wiki provide information on using Elastic Stack:
+* Elastic Stack [setup](https://github.com/diyinfosec/mft2json/wiki/Setting-up-Elastic-Stack)
+* [Loading](https://github.com/diyinfosec/mft2json/wiki/Loading-the-MFT-json-to-Elastic-Stack)the MFT json to ES. 
+
+## Other approaches 
+* [jq/jshon](https://asciinema.org/a/29298)
+* Splunk
+
 
 
