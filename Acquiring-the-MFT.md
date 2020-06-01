@@ -1,9 +1,12 @@
 ## Overview
 There are many tools available to do this. 
-Examples:
 
-TSK:
+## Some tools to acquire the MFT:
+[TSK](https://github.com/sleuthkit/sleuthkit):  
 `icat \\.\e: 0 > e_drive_mft.bin`
+
+[RawCopy](https://github.com/jschicht/RawCopy):  
+`RawCopy64.exe /FilenamePath:E:0 /OutputPath:G /AllAttr:1`
 
 FTK Imager:
 < TODO >
